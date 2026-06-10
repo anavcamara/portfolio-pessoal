@@ -1,2 +1,29 @@
-# portfolio-pessoal
-Portfólio pessoal desenvolvido com HTML, CSS e JavaScript, com foco em design moderno, responsividade e experiência de usuário. O projeto apresenta informações sobre mim, minhas habilidades e projetos desenvolvidos, além de uma seção de contato.
+# Portfólio Pessoal
+
+Este é meu portfólio pessoal desenvolvido para apresentar meus projetos, habilidades e experiências como desenvolvedora em formação.
+
+## Objetivo
+Criar uma interface moderna, responsiva e intuitiva para exibir meus trabalhos e facilitar o contato profissional.
+
+## Tecnologias utilizadas
+- HTML5
+- CSS3
+- JavaScript
+
+## Features
+- Design moderno e responsivo
+- Modo claro/escuro
+- Animações suaves entre páginas
+- Efeito de digitação na página inicial
+- Links para projetos e redes sociais
+- Seção de contato
+
+## Estrutura do projeto
+- Página inicial (Home)
+- Sobre mim
+- Habilidades
+- Projetos
+- Contato
+
+## Contato
+Disponível via LinkedIn e e-mail
